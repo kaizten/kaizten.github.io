@@ -177,7 +177,7 @@ Hola, el plugin [JSON API](https://grafana.github.io/grafana-json-datasource/) d
     En este caso, se está levantando el servidor en `localhost:80` (podrías ponerlo en el puerto que quisieras) y sirviendo los archivos que están en mi carpeta `/home/christopher/Downloads/`. Tendrías que cambiar esta carpeta por la que consideres y donde se encuentren los archivos con formato JSON a visualizar. 
 
     Al acceder a través del navegador a `localhost:80` algo similar a esto:
-    ![Ejemplo](https://kaizten.github.io/kaizten-tools/file-server/images/file-server.png). 
+    ![Ejemplo](/assets/tools/file-server/file-server.png).
 
     A partir de ahí, puedes acceder a cualquier archivo de la carpeta mediante el navegador. Por ejemplo, `http://localhost:80/instance.json`.
 

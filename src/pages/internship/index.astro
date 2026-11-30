@@ -1,31 +1,35 @@
 ---
 import BaseLayout from "../../layouts/BaseLayout.astro";
+import Breadcrumbs from "../../components/Breadcrumbs.astro";
 import Card from "../../components/Card.astro";
 import SiteHeader from "../../components/SiteHeader.astro";
 import SiteFooter from "../../components/SiteFooter.astro";
 import { internships } from "../../data/internships";
+
+import { pageUrl, withBase, isVisible } from "../../data/routes";
 
 const base = import.meta.env.BASE_URL;
 ---
 
 <BaseLayout title="Internship | Kaizten Analytics">
   <SiteHeader />
-  <main>
+  <main id="main-content" tabindex="-1">
     <section class="section-page tools-page" aria-labelledby="page-title">
+      <Breadcrumbs />
       <p class="eyebrow">Kaizten Analytics</p>
       <h1 id="page-title">Internship</h1>
 
       <div class="card-grid" aria-label="Internship institutions">
         {
-          internships.map((institution) => (
+          internships.filter(entry => isVisible(`internship/${entry.slug}`)).map((institution) => (
             <Card
               icon={institution.icon}
               title={institution.title}
               description={institution.description}
-              href={`${base}internship/${institution.slug}/`}
+              href={withBase(pageUrl(`internship/${institution.slug}`), base)}
               buttonHref={institution.websiteUrl}
               buttonIcon="WEB"
-              buttonText="Website"
+              buttonText=" "
             />
           ))
         }

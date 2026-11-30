@@ -2,5 +2,5 @@
 
 Manage pit operations with structured planning and control tools.
 
-- [Features](features)
-- [Use cases](use-cases)
+- [Features](/products/pit-manager/features/)
+- [Use cases](/products/pit-manager/use-cases/)

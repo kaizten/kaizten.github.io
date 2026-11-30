@@ -1,3 +1,5 @@
+import { sectionDefinitions } from "./routes";
+
 export type Section = {
   slug: string;
   label: string;
@@ -5,7 +7,7 @@ export type Section = {
   pages: string[];
 };
 
-export const sections: Section[] = [
+const sectionPages: Section[] = [
   {
     slug: "tools",
     label: "Tools",
@@ -86,7 +88,7 @@ export const sections: Section[] = [
   {
     slug: "teaching",
     label: "Teaching",
-    showInMenu: true,
+    showInMenu: false,
     pages: [
       "courses",
       "materials",
@@ -104,13 +106,18 @@ export const sections: Section[] = [
     ],
   },
   {
-    slug: "Brand identity",
+    slug: "brand-identity",
     label: "Brand Identity",
-    showInMenu: true,
+    showInMenu: false,
     pages: [
     ],
   }
 ];
+
+export const sections: Section[] = sectionPages.map(section => {
+  const metadata = sectionDefinitions.find(entry => entry.slug === section.slug);
+  return { ...section, label: metadata?.title ?? section.label, showInMenu: metadata?.visible ?? false };
+});
 
 export function getSection(slug: string): Section | undefined {
   return sections.find((section) => section.slug === slug);

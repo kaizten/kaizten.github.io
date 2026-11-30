@@ -24,7 +24,7 @@ Additionally, below we outline basic considerations that all code implemented in
 2. The name of each component must be in Pascal case.
 3. Each view must be located in folder `../vuejs/components/..`
 4. The components used must be 99% within [kaizten-vue](https://github.com/kaizten/kaizten-vue) library. That is, the number of files in the `components` folder should tend to `0`, with a few exceptions.
-5. Each component containing a form must include a data model. Read [this](view-model.md) for more information.
+5. Each component containing a form must include a data model. Read [this](/development/vuejs/view-model/) for more information.
 
 ## Views
 
@@ -32,7 +32,7 @@ Additionally, below we outline basic considerations that all code implemented in
 2. The name of each view must be in Pascal case.
 3. Each view must be located in folder `../vuejs/views/..`
 4. For each CRUD (Create, Read, Update, and Delete) operation of any entity , there must be a corresponding view in Vue whose file should be named using the format `EntityName+OperationName+View.vue` (for instance, `TaskCreateView.vue`, `TaskReadView.vue`, `TaskUpdateView.vue`,...). In other words, there cannot be a view for both creating and updating, or for creating, updating, and reading.
-5. Each view containing a form must include a data model. Read [this](view-model.md) for more information.
+5. Each view containing a form must include a data model. Read [this](/development/vuejs/view-model/) for more information.
 
 ### Layout and form components
 

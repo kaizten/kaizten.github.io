@@ -4,11 +4,11 @@ En Kaizten Analytics usamos [Slack](https://slack.com) para comunicarnos. Es la 
 
 Para acceder al espacio de trabajo de Kaizten Analytics en [Slack](https://slack.com) debes haber recibido una invitación:
 
-![Espacio de trabajo de Slack](https://kaizten.github.io/images/slack-workspace.png)
+![Espacio de trabajo de Slack](../../../../images/slack-workspace.png)
 
 Al acceder al espacio de trabajo de Slack lo primero que debes hacer es configurar tu perfil. Rellena tu perfil con tu nombre, apellidos y una foto para que el resto del equipo te identifique rápidamente:
 
-![Perfil de usuario](https://kaizten.github.io/images/slack-profile.png)
+![Perfil de usuario](../../../../images/slack-profile.png)
 
 A continuación encontrarás lo esencial para empezar a usar [Slack](https://slack.com) de forma efectiva en tu día a día.
 

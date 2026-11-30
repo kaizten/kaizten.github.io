@@ -2,5 +2,5 @@
 
 Manage entomology data, observations, and related field operations.
 
-- [Features](features)
-- [Use cases](use-cases)
+- [Features](/products/entomology-manager/features/)
+- [Use cases](/products/entomology-manager/use-cases/)

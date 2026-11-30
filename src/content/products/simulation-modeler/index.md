@@ -2,5 +2,5 @@
 
 Build and manage simulation models for operational experiments.
 
-- [Features](features)
-- [Use cases](use-cases)
+- [Features](/products/simulation-modeler/features/)
+- [Use cases](/products/simulation-modeler/use-cases/)

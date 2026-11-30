@@ -1,3 +1,3 @@
 # Sheriff
 
-* [Description](description)
+* [Description](/tools/sheriff/description/)

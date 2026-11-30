@@ -1185,7 +1185,7 @@ Hola, de acuerdo a la descripción del dominio planteada, tocaría realizar la i
 
 **Pasos a realizar:**
 
-1. Lee [este enlace](https://kaizten.github.io/development/ddd/entities) sobre cómo son las entidades en el contexto de [Domain-Driven Design](https://en.wikipedia.org/wiki/Domain-driven_design) para que comprendas cómo son y cuáles son sus utilidades. El enlace contiene además un ejemplo ilustrativo sobre cómo diseñar entidades en Java.
+1. Lee [este enlace](https://kaizten.github.io/development/ddd/entities/) sobre cómo son las entidades en el contexto de [Domain-Driven Design](https://en.wikipedia.org/wiki/Domain-driven_design) para que comprendas cómo son y cuáles son sus utilidades. El enlace contiene además un ejemplo ilustrativo sobre cómo diseñar entidades en Java.
 2. Si no está creada previamente, crea junto a la clase principal de tu back-end una carpeta `domain/entity`. 
 3. Crea un archivo Java que incluya una clase por cada una de las entidades de tu dominio. 
 4. Para cada entidad de tu dominio, pon los atributos indicados en el documento. En este momento, no te preocupes demasiado por los tipos de los atributos de las entidades. En todo caso, debes tener en cuenta que hay tipos como `UUID` (para representar identificadores unívocos) o `LocalDateTime` (para representar instantes de tiempo) que no es necesario que definas porque ya están definidos en el JDK de Java.
@@ -1199,7 +1199,7 @@ Hola, de acuerdo a la descripción del dominio planteada, tocaría realizar la i
 
 **Pasos a realizar:**
 
-1. Lee [este enlace](https://kaizten.github.io/development/ddd/enumerates) sobre cómo son los enumerados en el contexto de [Domain-Driven Design](https://en.wikipedia.org/wiki/Domain-driven_design) para que comprendas cómo son y cuáles son sus utilidades. El enlace contiene además un ejemplo ilustrativo sobre cómo diseñar enumerados en Java.
+1. Lee [este enlace](https://kaizten.github.io/development/ddd/enumerates/) sobre cómo son los enumerados en el contexto de [Domain-Driven Design](https://en.wikipedia.org/wiki/Domain-driven_design) para que comprendas cómo son y cuáles son sus utilidades. El enlace contiene además un ejemplo ilustrativo sobre cómo diseñar enumerados en Java.
 2. Si no está creada previamente, crea junto a la clase principal de tu back-end una carpeta `domain/enumerate`. 
 3. Crea un archivo Java que incluya un `enum` por cada una de los enumerados de tu dominio. 
 4. Para cada enumerado de tu dominio, pon los valores correspondientes de dicho enumerado así como métodos similares a los del código de ejemplo.
@@ -1210,7 +1210,7 @@ Hola, es conveniente que los atributos de las entidades que tienes en el dominio
 
 **Pasos a realizar:**
 
-1. Lee [este enlace](https://kaizten.github.io/development/ddd/value-objects) sobre cómo son los objetos valor en el contexto de [Domain-Driven Design](https://en.wikipedia.org/wiki/Domain-driven_design) para que comprendas cómo son y cuáles son sus utilidades. El enlace contiene además un ejemplo ilustrativo sobre cómo diseñar objetos valor en Java.
+1. Lee [este enlace](https://kaizten.github.io/development/ddd/value-objects/) sobre cómo son los objetos valor en el contexto de [Domain-Driven Design](https://en.wikipedia.org/wiki/Domain-driven_design) para que comprendas cómo son y cuáles son sus utilidades. El enlace contiene además un ejemplo ilustrativo sobre cómo diseñar objetos valor en Java.
 2. Si no está creada previamente, crea junto a la clase principal de tu back-end una carpeta `domain/valueobject`.
 3. Crea un archivo Java que incluya una clase por cada una de los objetos valor de tu dominio. 
 4. Para cada objeto valor de tu dominio, pon los atributos indicados en el documento. Estos atributos sí pueden ser tipos básicos como `int`, `String` o `double`, entre otros.
@@ -1220,7 +1220,7 @@ Hola, es conveniente que los atributos de las entidades que tienes en el dominio
 
 #### Tests de entidades
 
-Hola, las entidades del dominio deben estar testeadas para evitar posibles errores en el funcionamiento de la aplicación. En [este enlace](https://kaizten.github.io/development/hexagonal-architecture/entity_tests.html) tienes una guía de los tests que debería tener cada entidad de tu dominio para tener una cierta garantía de que funciona correctamente.
+Hola, las entidades del dominio deben estar testeadas para evitar posibles errores en el funcionamiento de la aplicación. En [este enlace](https://kaizten.github.io/development/hexagonal-architecture/entity-tests/) tienes una guía de los tests que debería tener cada entidad de tu dominio para tener una cierta garantía de que funciona correctamente.
 
 **Pasos a realizar:**
 
@@ -1229,7 +1229,7 @@ Hola, las entidades del dominio deben estar testeadas para evitar posibles error
 
 #### Tests de los enumerados
 
-Hola, los enumerados del dominio deben estar testeados para evitar posibles errores en el funcionamiento de la aplicación. En [este enlace](https://kaizten.github.io/development/hexagonal-architecture/enumerate_tests.html) tienes una guía de los tests que debería tener cada enumerado de tu dominio para tener una cierta garantía de que funciona correctamente.
+Hola, los enumerados del dominio deben estar testeados para evitar posibles errores en el funcionamiento de la aplicación. En [este enlace](https://kaizten.github.io/development/hexagonal-architecture/enumerate-tests/) tienes una guía de los tests que debería tener cada enumerado de tu dominio para tener una cierta garantía de que funciona correctamente.
 
 **Pasos a realizar:**
 
@@ -1238,7 +1238,7 @@ Hola, los enumerados del dominio deben estar testeados para evitar posibles erro
 
 #### Tests de objetos valor
 
-Hola, los objetos de valor del dominio deben estar testeados para evitar posibles errores en el funcionamiento de la aplicación. En [este enlace](https://kaizten.github.io/development/hexagonal-architecture/value-object_tests.html) tienes una guía de los tests que debería tener cada objeto de valor de tu dominio para tener una cierta garantía de que funciona correctamente.
+Hola, los objetos de valor del dominio deben estar testeados para evitar posibles errores en el funcionamiento de la aplicación. En [este enlace](https://kaizten.github.io/development/hexagonal-architecture/value-object-tests/) tienes una guía de los tests que debería tener cada objeto de valor de tu dominio para tener una cierta garantía de que funciona correctamente.
 
 **Pasos a realizar:**
 

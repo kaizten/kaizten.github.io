@@ -26,13 +26,6 @@ const institutionMetadata: Record<
     icon: "ULL",
     description: "Internship documentation and onboarding material for ULL students.",
     websiteUrl: "https://www.ull.es",
-    /*pages: [
-      {
-        slug: "script-infrastructure-checker",
-        title: "Infrastructure checker script",
-        href: "assets/development/script-infrastructure-checker.sh",
-      },
-    ]*/
   },
   ulpgc: {
     title: "Universidad de Las Palmas de Gran Canaria",

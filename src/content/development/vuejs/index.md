@@ -1,8 +1,8 @@
 # Vue.js
 
-- [Style guide](./style-guide.md)
-- [Modelo de datos de vista y componentes](./view-model.md)
+- [Style guide](/development/vuejs/style-guide/)
+- [Modelo de datos de vista y componentes](/development/vuejs/view-model/)
 - **Forms:**
-  - [Tests](./tests_form.md)
-- [Good practices](./good-practices.md)
-- [SOLID principles](./solid-principles.md)
+  - [Tests](/development/vuejs/tests-form/)
+- [Good practices](/development/vuejs/good-practices/)
+- [SOLID principles](/development/vuejs/solid-principles/)

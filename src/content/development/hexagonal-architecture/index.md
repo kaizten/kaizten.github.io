@@ -49,19 +49,19 @@ La capa de dominio contiene las entidades y objetos valor que representan la ló
 
 Son objetos que tienen una identidad única y un ciclo de vida. Ejemplo: `Pedido`, `Cliente`. Los atributos de las entidades son generalmente objetos de valor, que son descritos a continuación. 
 
-En [este enlace](./domain/entities.md) puedes encontrar una descripción completa de cómo funcionan.
+En [este enlace](/development/hexagonal-architecture/domain/entities/) puedes encontrar una descripción completa de cómo funcionan.
 
 ### Objetos de valor
 
 Son objetos inmutables cuya identidad depende de los valores de sus atributos y no de su lugar en la memoria de la máquina. Ejemplo: `Dirección`, `Moneda`. Generalmente, son objetos empleados como tipo de los atributos de las entidades.
 
-En [este enlace](./domain/value-objects.md) puedes encontrar una descripción completa de cómo funcionan.
+En [este enlace](/development/hexagonal-architecture/domain/value-objects/) puedes encontrar una descripción completa de cómo funcionan.
 
 ### Enumerados
 
 Objetos inmutables que pueden tomar un valor de un conjunto preestablecido.
 
-En [este enlace](./domain/enumerates.md) puedes encontrar una descripción completa de cómo funcionan.
+En [este enlace](/development/hexagonal-architecture/domain/enumerates/) puedes encontrar una descripción completa de cómo funcionan.
 
 ## Capa de aplicación
 
@@ -69,11 +69,11 @@ La capa de aplicación es la encargada de coordinar las operaciones del sistema.
 
 ### Casos de uso
 
-Representan la lógica que resuelve tareas específicas. Son la entrada principal a la lógica de negocio. En [este enlace](./application/use-cases.md) puedes encontrar una descripción sobre cómo crear casos de uso.
+Representan la lógica que resuelve tareas específicas. Son la entrada principal a la lógica de negocio. En [este enlace](/development/hexagonal-architecture/application/use-cases/) puedes encontrar una descripción sobre cómo crear casos de uso.
 
 ### Servicios
 
-Los servicios son la implementación concreta de los casos de uso. En [este enlace](./application/services.md) puedes encontrar una descripción sobre cómo crear servicios.
+Los servicios son la implementación concreta de los casos de uso. En [este enlace](/development/hexagonal-architecture/application/services/) puedes encontrar una descripción sobre cómo crear servicios.
 
 ### Repositorios
 

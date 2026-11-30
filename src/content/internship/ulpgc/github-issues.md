@@ -2,7 +2,7 @@
 
 Durante las prácticas se te irán asignando **issues** en los repositorios a los que tienes acceso. A continuación puedes ver qué forma tienen y dónde puedes encontrarlos dentro de un repositorio (pestaña `Issues`):
 
-![GitHub issue](../images/github-issue.png "GitHub issue")
+![GitHub issue](../../../../images/github-issue.png "GitHub issue")
 
 Cada vez que se te asigne un issue, recibirás un **correo electrónico** con la información correspondiente. Es importante que:
 

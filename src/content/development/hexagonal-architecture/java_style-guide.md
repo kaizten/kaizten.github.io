@@ -55,13 +55,13 @@
 
 #### Tests
 
-* The tests defined for entities defined [here](./entity_tests.md) must be implemented.
+* The tests defined for entities defined [here](/development/hexagonal-architecture/entity-tests/) must be implemented.
 
 ### Enumerates
 
 #### Tests
 
-* The tests defined for enumerates defined [here](./enumerate_tests.md) must be implemented.
+* The tests defined for enumerates defined [here](/development/hexagonal-architecture/enumerate-tests/) must be implemented.
 
 ### Value objects
 
@@ -72,7 +72,7 @@
 
 #### Tests
 
-* The tests defined for value objects defined [here](./value-object_tests.md) must be implemented.
+* The tests defined for value objects defined [here](/development/hexagonal-architecture/value-object-tests/) must be implemented.
 
 #### Comments
 

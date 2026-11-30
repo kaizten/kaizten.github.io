@@ -1,15 +1,17 @@
 ---
 import BaseLayout from "./BaseLayout.astro";
 import SiteHeader from "../components/SiteHeader.astro";
+import Breadcrumbs from "../components/Breadcrumbs.astro";
 import SiteFooter from "../components/SiteFooter.astro";
 
-const { title = "Kaizten Analytics" } = Astro.props;
+const { title = "Kaizten Analytics", wide = false } = Astro.props;
 ---
 
 <BaseLayout title={title}>
   <SiteHeader />
-  <main>
-    <article class="markdown-page">
+  <main id="main-content" tabindex="-1">
+    <article class:list={["markdown-page", { "directory-page": wide }]}>
+      <Breadcrumbs />
       <p class="eyebrow">Kaizten Analytics</p>
       <slot />
     </article>
@@ -29,13 +31,17 @@ const { title = "Kaizten Analytics" } = Astro.props;
       range.selectNodeContents(code);
       selection?.removeAllRanges();
       selection?.addRange(range);
-      document.execCommand("copy");
+      const copied = document.execCommand("copy");
       selection?.removeAllRanges();
+      if (!copied) {
+        button.textContent = "Select code to copy";
+        return;
+      }
     }
 
     button.textContent = "Copied";
     window.setTimeout(() => {
-      button.textContent = "Copy";
+      button.textContent = "Copy code";
     }, 1600);
   };
 
@@ -46,8 +52,9 @@ const { title = "Kaizten Analytics" } = Astro.props;
     const button = document.createElement("button");
     button.type = "button";
     button.className = "copy-code-button";
-    button.textContent = "Copy";
+    button.textContent = "Copy code";
     button.setAttribute("aria-label", "Copy code to clipboard");
+    button.setAttribute("aria-live", "polite");
     button.addEventListener("click", () => copyCode(button, code));
     pre.append(button);
   });

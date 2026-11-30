@@ -1,42 +1,32 @@
 ---
+import { Image } from 'astro:assets';
+import logo from '../../images/logo-vertical-purple.png';
+import { sectionDefinitions, withBase } from '../data/routes';
 const base = import.meta.env.BASE_URL;
-const navItems = [
-  { href: `${base}tools/`, label: "Tools" },
-  { href: `${base}development/`, label: "Development" },
-  { href: `${base}problems/`, label: "Problems" },
-  { href: `${base}partners/`, label: "Partners" },
-  { href: `${base}internship/`, label: "Internship" },
-  { href: `${base}teaching/`, label: "Teaching" },
-];
+const navItems = sectionDefinitions.filter(section => section.visible).map(section => ({ href: withBase(section.url, base), label: section.title }));
 ---
-
 <header class="site-header">
-  <a class="brand" href={base} aria-label="Kaizten Analytics home">
-    <span class="brand-mark" aria-hidden="true">K</span>
-    <span>Kaizten Analytics</span>
-  </a>
-
-  <button
-    class="nav-toggle"
-    type="button"
-    aria-expanded="false"
-    aria-controls="site-navigation"
-  >
-    <span class="nav-toggle-line"></span>
-    <span class="nav-toggle-line"></span>
-    <span class="nav-toggle-line"></span>
-    <span class="sr-only">Toggle navigation</span>
-  </button>
-
-  <nav class="site-nav" id="site-navigation" aria-label="Primary navigation">
-    {
-      navItems.map((item) => (
-        <a href={item.href}>{item.label}</a>
-      ))
-    }
-  </nav>
+  <div class="header-inner">
+    <a class="brand" href={base} aria-label="Kaizten Analytics home">
+      <Image class="brand-logo" src={logo} alt="" width={40} height={44} loading="eager" />
+      <span>Kaizten Analytics</span>
+    </a>
+    <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="site-navigation">
+      <span class="nav-toggle-line"></span><span class="nav-toggle-line"></span><span class="nav-toggle-line"></span>
+      <span class="sr-only">Toggle navigation</span>
+    </button>
+    <nav class="site-nav" id="site-navigation" aria-label="Primary navigation">
+      {navItems.map(item => <a href={item.href} aria-current={Astro.url.pathname === item.href ? 'page' : Astro.url.pathname.startsWith(item.href) ? 'location' : undefined}>{item.label}</a>)}
+    </nav>
+    <div class="theme-control">
+      <label for="theme-select" class="sr-only">Color theme</label>
+      <select id="theme-select" name="theme">
+        <option value="system">System theme</option><option value="light">Light theme</option><option value="dark">Dark theme</option>
+      </select>
+    </div>
+  </div>
 </header>
-
 <script>
-  import "../scripts/navigation.ts";
+  import '../scripts/navigation';
+  import '../scripts/theme';
 </script>

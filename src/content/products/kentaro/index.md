@@ -2,5 +2,5 @@
 
 Support optimization and decision-making scenarios.
 
-- [Features](features)
-- [Use cases](use-cases)
+- [Features](/products/kentaro/features/)
+- [Use cases](/products/kentaro/use-cases/)

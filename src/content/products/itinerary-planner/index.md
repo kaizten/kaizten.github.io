@@ -2,5 +2,5 @@
 
 Design and organize itineraries with structured planning support.
 
-- [Features](features)
-- [Use cases](use-cases)
+- [Features](/products/itinerary-planner/features/)
+- [Use cases](/products/itinerary-planner/use-cases/)

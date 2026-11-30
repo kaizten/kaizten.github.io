@@ -1,8 +1,11 @@
 ---
+import Breadcrumbs from "./Breadcrumbs.astro";
+import Icon from "./Icon.astro";
 const { eyebrow = "Kaizten Analytics", title, pages = [] } = Astro.props;
 ---
 
 <section class="section-page" aria-labelledby="page-title">
+  <Breadcrumbs />
   <p class="eyebrow">{eyebrow}</p>
   <h1 id="page-title">{title}</h1>
 
@@ -13,7 +16,7 @@ const { eyebrow = "Kaizten Analytics", title, pages = [] } = Astro.props;
           <span>
             <strong>{page.title}</strong>
           </span>
-          <span aria-hidden="true">-></span>
+          <Icon name="chevron" size={18} />
         </a>
       ))
     }

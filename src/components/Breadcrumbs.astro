@@ -1,0 +1,13 @@
+---
+import { routes, sectionDefinitions, withBase } from '../data/routes';
+const base = import.meta.env.BASE_URL;
+const prefix = base.replace(/\/$/, '');
+const pathname = prefix && Astro.url.pathname.startsWith(prefix + '/') ? Astro.url.pathname.slice(prefix.length) : Astro.url.pathname;
+const segments = pathname.split('/').filter(Boolean);
+const crumbs = segments.map((segment, index) => {
+  const url = '/' + segments.slice(0, index + 1).join('/') + '/';
+  const entry = routes.get(url) ?? sectionDefinitions.find(section => section.url === url);
+  return { url, title: entry?.title ?? segment, linked: Boolean(entry), current: index === segments.length - 1 };
+});
+---
+{crumbs.length > 0 && <nav class="breadcrumbs" aria-label="Breadcrumb"><ol><li><a href={base}>Home</a></li>{crumbs.map(crumb => <li>{crumb.current ? <span aria-current="page">{crumb.title}</span> : crumb.linked ? <a href={withBase(crumb.url, base)}>{crumb.title}</a> : <span>{crumb.title}</span>}</li>)}</ol></nav>}

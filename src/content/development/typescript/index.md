@@ -1,15 +1,15 @@
 # TypeScript
 
-- [Style guide](./style-guide.md)
+- [Style guide](/development/typescript/style-guide/)
 - **Entities:**
-  - [Description](./typescript_entity.md)
-  - [Tests](./tests_entity.md)
-- **Enumerates:**    
-  - [Description](./typescript_enumerate.md)
-  - [Tests](./tests_enumerate.md)
+  - [Description](/development/typescript/typescript-entity/)
+  - [Tests](/development/typescript/tests-entity/)
+- **Enumerates:**
+  - [Description](/development/typescript/typescript-enumerate/)
+  - [Tests](/development/typescript/tests-enumerate/)
 - **Value objects:**
-  - [Description](./typescript_value-object.md)  
-  - [Tests](./tests_value-object.md)
-- [Good practices](./good-practices.md)
-- [SOLID principles](./solid-principles.md)
-- [Access to private repositories](./access-private-repositories.md)
+  - [Description](/development/typescript/typescript-value-object/)
+  - [Tests](/development/typescript/tests-value-object/)
+- [Good practices](/development/typescript/good-practices/)
+- [SOLID principles](/development/typescript/solid-principles/)
+- [Access to private repositories](/development/typescript/access-private-repositories/)

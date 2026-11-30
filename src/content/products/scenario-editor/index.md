@@ -2,5 +2,5 @@
 
 Create, adjust, and inspect scenarios for analysis workflows.
 
-- [Features](features)
-- [Use cases](use-cases)
+- [Features](/products/scenario-editor/features/)
+- [Use cases](/products/scenario-editor/use-cases/)

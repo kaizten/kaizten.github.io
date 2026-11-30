@@ -9,7 +9,7 @@
   - [`random()`](#random)
   - [`valueOf()`](#valueof)
 
-Given an enumerate `<Enum>` defined in `<Enum>.java`, there must be a file `<Enum>Tests.java` located in folder `test` of the Java component. This file should contain at least the tests described below depending on the methods defined in the enumerate. The following list uses the example provided [here](https://kaizten.github.io/development/java/example_enumerate) as reference to illustrate the tests.
+Given an enumerate `<Enum>` defined in `<Enum>.java`, there must be a file `<Enum>Tests.java` located in folder `test` of the Java component. This file should contain at least the tests described below depending on the methods defined in the enumerate. The following list uses the example provided [here](/development/java/example-enumerate/) as reference to illustrate the tests.
 
 ## `fromString()`
 

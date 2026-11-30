@@ -684,7 +684,7 @@ Hola, [Vue - Official](https://marketplace.visualstudio.com/items?itemName=Vue.v
 
 ## `script-github-commit.sh`
 
-Hola, hemos preparado un script estándar para gestionemos nuestros commits y pushes de manera segura y ordenada. El script se llama `script-github-commit.sh` y puedes encontrarlo en la raíz de tu repositorio de trabajo. Su función principal es subir tus cambios al repositorio remoto en [GitHub](www.github.com) evitando conflictos innecesarios.
+Hola, hemos preparado un script estándar para gestionemos nuestros commits y pushes de manera segura y ordenada. El script se llama `script-github-commit.sh` y puedes encontrarlo en la raíz de tu repositorio de trabajo. Su función principal es subir tus cambios al repositorio remoto en [GitHub](https://www.github.com) evitando conflictos innecesarios.
 
 **¿Qué hace este script?**
 
@@ -739,7 +739,7 @@ El objetivo principal de usar este tipo de arquitectura de software es crear apl
 
 **Pasos a realizar:**
 
-1. Lee detenidamente [este enlace](https://kaizten.github.io/development/hexagonal-architecture/) donde se explica qué es la arquitectura hexagonal, así como sus principales componentes.
+1. Lee detenidamente [este enlace](/development/hexagonal-architecture/) donde se explica qué es la arquitectura hexagonal, así como sus principales componentes.
 2. Hazme saber cualquier duda que te surja.
 
 ## App

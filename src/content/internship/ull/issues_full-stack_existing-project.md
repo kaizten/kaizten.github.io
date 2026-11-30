@@ -20,7 +20,7 @@ Hola, si te parece bien, vamos a ir revisando cada parte del código para que co
 
 Podemos empezar por los objetos valor del dominio. En el siguiente enlace tienes una descripción sobre cómo diseñar objetos valor y qué características deben cumplir:
 
-[https://kaizten.github.io/development/ddd/value-objects.html](https://kaizten.github.io/development/ddd/value-objects.html)
+[https://kaizten.github.io/development/ddd/value-objects/](/development/ddd/value-objects/)
 
 Revisa con calma los objetos valor que tienes en el dominio del back-end y trata de corregirlos, tal como se indica en el enlace que te pasé.
 
@@ -30,7 +30,7 @@ Indícame si te surge cualquier duda.
 
 Hola, otro aspecto a revisar del dominio son los enumerados. En el siguiente enlace tienes una descripción sobre cómo diseñar enumerados y qué características deben cumplir:
 
-[https://kaizten.github.io/development/ddd/enumerates.html](https://kaizten.github.io/development/ddd/enumerates.html)
+[https://kaizten.github.io/development/ddd/enumerates/](/development/ddd/enumerates/)
 
 Revisa con calma los enumerados que tienes en el dominio del back-end y trata de corregirlos, tal como se indica en el enlace que te pasé.
 
@@ -40,7 +40,7 @@ Indícame si te surge cualquier duda.
 
 Hola, el elemento fundamental del dominio son las entidades. Te paso un enlace donde se describen:
 
-[https://kaizten.github.io/development/ddd/entities.html](https://kaizten.github.io/development/ddd/entities.html)
+[https://kaizten.github.io/development/ddd/entities/](/development/ddd/entities/)
 
 Revisa con calma las entidades que tienes en el dominio del back-end y trata de corregirlos, tal como se indica en el enlace que te pasé.
 
@@ -48,7 +48,7 @@ Indícame si te surge cualquier duda.
 
 #### Tests de entidades
 
-Hola, las entidades del dominio deben estar testeadas para evitar posibles errores en el funcionamiento de la aplicación. En [este enlace](https://kaizten.github.io/development/java/hexagonal-architecture/entity_tests.html) tienes una guía de los tests que debería tener cada entidad de tu dominio para tener una cierta garantía de que funciona correctamente.
+Hola, las entidades del dominio deben estar testeadas para evitar posibles errores en el funcionamiento de la aplicación. En [este enlace](/development/hexagonal-architecture/entity-tests/) tienes una guía de los tests que debería tener cada entidad de tu dominio para tener una cierta garantía de que funciona correctamente.
 
 **Pasos a realizar:**
 
@@ -57,7 +57,7 @@ Hola, las entidades del dominio deben estar testeadas para evitar posibles error
 
 #### Tests de los enumerados
 
-Hola, los enumerados del dominio deben estar testeados para evitar posibles errores en el funcionamiento de la aplicación. En [este enlace](https://kaizten.github.io/development/java/hexagonal-architecture/enumerate_tests.html) tienes una guía de los tests que debería tener cada enumerado de tu dominio para tener una cierta garantía de que funciona correctamente.
+Hola, los enumerados del dominio deben estar testeados para evitar posibles errores en el funcionamiento de la aplicación. En [este enlace](/development/hexagonal-architecture/enumerate-tests/) tienes una guía de los tests que debería tener cada enumerado de tu dominio para tener una cierta garantía de que funciona correctamente.
 
 **Pasos a realizar:**
 
@@ -66,7 +66,7 @@ Hola, los enumerados del dominio deben estar testeados para evitar posibles erro
 
 #### Tests de objetos valor
 
-Hola, los objetos de valor del dominio deben estar testeados para evitar posibles errores en el funcionamiento de la aplicación. En [este enlace](https://kaizten.github.io/development/java/hexagonal-architecture/value-object_tests.html) tienes una guía de los tests que debería tener cada objeto de valor de tu dominio para tener una cierta garantía de que funciona correctamente.
+Hola, los objetos de valor del dominio deben estar testeados para evitar posibles errores en el funcionamiento de la aplicación. En [este enlace](/development/hexagonal-architecture/value-object-tests/) tienes una guía de los tests que debería tener cada objeto de valor de tu dominio para tener una cierta garantía de que funciona correctamente.
 
 **Pasos a realizar:**
 
