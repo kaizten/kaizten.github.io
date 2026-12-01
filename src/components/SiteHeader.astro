@@ -18,15 +18,8 @@ const navItems = sectionDefinitions.filter(section => section.visible).map(secti
     <nav class="site-nav" id="site-navigation" aria-label="Primary navigation">
       {navItems.map(item => <a href={item.href} aria-current={Astro.url.pathname === item.href ? 'page' : Astro.url.pathname.startsWith(item.href) ? 'location' : undefined}>{item.label}</a>)}
     </nav>
-    <div class="theme-control">
-      <label for="theme-select" class="sr-only">Color theme</label>
-      <select id="theme-select" name="theme">
-        <option value="system">System theme</option><option value="light">Light theme</option><option value="dark">Dark theme</option>
-      </select>
-    </div>
   </div>
 </header>
 <script>
   import '../scripts/navigation';
-  import '../scripts/theme';
 </script>

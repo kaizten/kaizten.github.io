@@ -7,8 +7,7 @@ import { documentPresentation } from "./scripts/document-presentation.mjs";
 export default defineConfig({
   markdown: {
     shikiConfig: {
-      themes: { light: "github-light", dark: "github-dark" },
-      defaultColor: false,
+      theme: "github-light",
     },
   },
   integrations: [documentPresentation(), routeOutput()],

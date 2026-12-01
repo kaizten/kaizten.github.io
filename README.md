@@ -66,23 +66,23 @@ The checks cover canonical URLs, legacy mappings, navigation visibility, directo
 landings, and internal page/image/download destinations throughout the built site.
 
 
-## Appearance and themes
+## Appearance
 
 Global styles define separate reading and catalogue widths, compact article
 headings, and responsive layouts for desktop, tablet and mobile. The header uses
 the existing Kaizten logo; inline SVG icons share the current text color.
 
-The color selector supports System, Light and Dark. A saved choice is applied
-before content is displayed and synchronized between tabs. Without JavaScript,
-the palette follows the system preference and the mobile navigation stays visible.
+The site always uses the light palette, including code highlighting and browser
+controls. Saved theme choices and system dark-mode preferences are ignored.
+Without JavaScript, the mobile navigation stays visible.
 
 Breadcrumbs and active section labels use the shared route catalogue, independently
 of Markdown content. Standalone Markdown images may include an optional title to
 show a caption: `![Alternative text](image.png "Caption")`. Captions and scrollable
 table regions are rendered in both development and production. Code highlighting
-includes separate palettes for light and dark themes.
+uses the GitHub Light palette.
 
-`npm test` covers theme selection and storage failures, mobile-menu dismissal,
+`npm test` covers light-only rendering, mobile-menu dismissal,
 rendered navigation, documentation formatting, palette contrast, and route checks.
 Browser review should additionally cover 360, 768, 1024 and 1440 px, 200% zoom,
 keyboard navigation and reduced-motion preferences.
